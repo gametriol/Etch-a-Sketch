@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(48, 17, 17);
+    margin: 0 0;
+    color:white ;
+}
+header{
+    
+    text-align: center;
+}
+footer{
+    text-align: center;
+    font-style: italic;
+}
+.pixel{
+    background-color: aqua;
+    margin: 0 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+.pixel:hover{
+    background-color: aliceblue;
+}
+.canvas{
+    height: 80vh;
+    width: 100%;
+    background-color: rgb(38, 98, 150);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 500px;
+    flex-wrap: wrap;
+}
+.box{
+
+}
